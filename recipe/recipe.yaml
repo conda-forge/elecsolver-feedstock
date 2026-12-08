@@ -2,7 +2,7 @@ schema_version: 1
 
 context:
   name: elecsolver
-  version: 2.2.1
+  version: 2.2.2
 
 package:
   name: ${{ name|lower }}
@@ -10,7 +10,7 @@ package:
 
 source:
   url: https://github.com/williampiat3/ElecSolver/archive/refs/tags/${{ version }}.tar.gz
-  sha256: a62a99e9021ad013b851ade1659f789afee428dc1bfe85ba67f125790e117bb8
+  sha256: 76ececcbc00f336e664bf9933f7acfe7d95da38efe36f2b8e12381eb950f3e7b
 
 
 
