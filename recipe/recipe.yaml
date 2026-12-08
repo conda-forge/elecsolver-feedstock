@@ -10,7 +10,7 @@ package:
 
 source:
   url: https://github.com/williampiat3/ElecSolver/archive/refs/tags/${{ version }}.tar.gz
-  sha256: ff98a0e72162c88b78b27b0aadef510cf7f9935e877acf66be59de7c97171e85
+  sha256: 76ececcbc00f336e664bf9933f7acfe7d95da38efe36f2b8e12381eb950f3e7b
 
 
 
